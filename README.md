@@ -4,7 +4,7 @@
 
 ## 项目用途
 
-本仓库主要为 [easy-steamdeck-galgame](https://github.com/yahengsu/easy-steamdeck-galgame) 项目提供字体资源支持。
+本仓库主要为 [easy-steamdeck-galgame](https://github.com/yikolemon/easy-steamdeck-galgame) 项目提供字体资源支持。
 
 ## Release 说明
 
@@ -14,4 +14,4 @@
 
 ## 贡献
 
-如需添加或更新字体资源，请提交 Issue 或 Pull Request。
+如需添加或更新字体资源，请提交 Issue。
